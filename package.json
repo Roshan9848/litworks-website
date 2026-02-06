@@ -1,0 +1,12 @@
+{
+  "name": "litworks-website-root",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "install:client": "npm --prefix ./litworks-website install",
+    "dev": "npm --prefix ./litworks-website run dev",
+    "build": "npm --prefix ./litworks-website run build",
+    "preview": "npm --prefix ./litworks-website run preview",
+    "lint": "npm --prefix ./litworks-website run lint"
+  }
+}
